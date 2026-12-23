@@ -1,55 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Уведомления</string>
-    <string name="second_screen_title">Координаты</string>
-    <string name="permission_warning">Для нормальной работы приложения нужно предоставить разрешение на показ уведомлений.</string>
-    <string name="open_settings">Открыть настройки приложения</string>
+    <string name="app_name">Герои Dota 2</string>
+    <string name="library_title">Список героев</string>
+    <string name="back">Назад</string>
+    <string name="next">Вперёд</string>
+    <string name="finish">Завершить</string>
+    <string name="onboarding_image_description">Онбординг, картинка %1$d</string>
 
-    <string name="title_input_label">Заголовок уведомления</string>
-    <string name="hint_notification_title">Введите заголовок</string>
-    <string name="text_input_label">Текст уведомления</string>
-    <string name="hint_notification_text">Введите текст уведомления</string>
-    <string name="non_cancellable">Сделать уведомление неотменяемым</string>
-    <string name="importance_label">Важность уведомления</string>
-    <string name="send_notification">Отправить уведомление</string>
-    <string name="open_second_screen">Открыть второй экран</string>
+    <string name="sort_button_description">Сортировка</string>
+    <string name="sort_title">Сортировка</string>
+    <string name="sort_alphabet">По алфавиту</string>
+    <string name="sort_id">По id</string>
+    <string name="sort_date">По дате (сначала новые)</string>
 
-    <string-array name="importance_options">
-        <item>Min</item>
-        <item>Default</item>
-        <item>High</item>
+    <string name="item_id">ID: %1$d</string>
+    <string name="item_date">Дата: %1$s</string>
+
+    <string-array name="hero_names">
+        <item>Абаддон</item>
+        <item>Анти-Маг</item>
+        <item>Акс</item>
+        <item>Пудж</item>
+        <item>Инвокер</item>
+        <item>Джаггернаут</item>
+        <item>Кристал Мейден</item>
+        <item>Шадоу Финд</item>
+        <item>Слардар</item>
+        <item>Рики</item>
+        <item>Снайпер</item>
+        <item>Тайни</item>
+        <item>Лион</item>
+        <item>Морфи</item>
+        <item>Виндрейнджер</item>
+        <item>Темплар Ассасин</item>
+        <item>Стром Спирит</item>
+        <item>Фантомка</item>
+        <item>Тинкер</item>
+        <item>Даззл</item>
     </string-array>
 
-    <string name="optional_section">Дополнительно</string>
-    <string name="active_ids">Активные уведомления: %1$s</string>
-    <string name="active_ids_separator">", "</string>
-    <string name="no_active_notifications">Активных уведомлений нет</string>
-    <string name="hint_notification_id">ID уведомления</string>
-    <string name="edit_notification">Редактировать</string>
-    <string name="delete_notification">Удалить</string>
-    <string name="delete_all_notifications">Удалить все</string>
-
-    <string name="fill_title_and_text">Заполните заголовок и текст уведомления</string>
-    <string name="notification_sent">Уведомление отправлено, id: %1$d</string>
-    <string name="notification_updated">Уведомление с id %1$d обновлено</string>
-    <string name="notification_deleted">Уведомление с id %1$d удалено</string>
-    <string name="all_notifications_deleted">Все уведомления удалены</string>
-    <string name="enter_notification_id">Введите id уведомления</string>
-    <string name="invalid_notification_id">Некорректный id уведомления</string>
-    <string name="notification_not_found">Активное уведомление с таким id не найдено</string>
-
-    <string name="channel_min_name">Минимальная важность</string>
-    <string name="channel_min_description">Тихие уведомления без звука</string>
-    <string name="channel_default_name">Обычная важность</string>
-    <string name="channel_default_description">Обычные уведомления со звуком</string>
-    <string name="channel_high_name">Высокая важность</string>
-    <string name="channel_high_description">Важные уведомления с всплывающим окном</string>
-
-    <string name="location_hint">Для определения координат нажмите на кнопку</string>
-    <string name="get_location">Определить координаты</string>
-    <string name="location_searching">Определение координат…</string>
-    <string name="location_permission_denied">Разрешение на доступ к геолокации не предоставлено. Предоставьте его в настройках приложения.</string>
-    <string name="location_unavailable">Не удалось определить координаты. Проверьте, включена ли геолокация.</string>
-    <string name="location_result">Широта: %1$.6f\nДолгота: %2$.6f</string>
-    <string name="back">Назад</string>
+    <string-array name="hero_dates">
+        <item>2019-03-14</item>
+        <item>2021-07-22</item>
+        <item>2018-11-05</item>
+        <item>2022-05-18</item>
+        <item>2020-09-30</item>
+        <item>2023-01-12</item>
+        <item>2019-08-24</item>
+        <item>2024-02-06</item>
+        <item>2018-04-19</item>
+        <item>2021-11-09</item>
+        <item>2020-03-27</item>
+        <item>2022-10-15</item>
+        <item>2019-06-02</item>
+        <item>2023-07-21</item>
+        <item>2021-01-30</item>
+        <item>2024-06-08</item>
+        <item>2020-12-03</item>
+        <item>2022-08-17</item>
+        <item>2018-09-11</item>
+        <item>2023-04-25</item>
+    </string-array>
 </resources>
