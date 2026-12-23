@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Герои Dota 2</string>
+    <string name="library_title">Список героев</string>
+    <string name="back">Назад</string>
+    <string name="next">Вперёд</string>
+    <string name="finish">Завершить</string>
+    <string name="onboarding_image_description">Онбординг, картинка %1$d</string>
+
+    <string name="sort_button_description">Сортировка</string>
+    <string name="sort_title">Сортировка</string>
+    <string name="sort_alphabet">По алфавиту</string>
+    <string name="sort_id">По id</string>
+    <string name="sort_date">По дате (сначала новые)</string>
+
+    <string name="item_id">ID: %1$d</string>
+    <string name="item_date">Дата: %1$s</string>
+
+    <string-array name="hero_names">
+        <item>Абаддон</item>
+        <item>Анти-Маг</item>
+        <item>Акс</item>
+        <item>Пудж</item>
+        <item>Инвокер</item>
+        <item>Джаггернаут</item>
+        <item>Кристал Мейден</item>
+        <item>Шадоу Финд</item>
+        <item>Слардар</item>
+        <item>Рики</item>
+        <item>Снайпер</item>
+        <item>Тайни</item>
+        <item>Лион</item>
+        <item>Морфи</item>
+        <item>Виндрейнджер</item>
+        <item>Темплар Ассасин</item>
+        <item>Стром Спирит</item>
+        <item>Фантомка</item>
+        <item>Тинкер</item>
+        <item>Даззл</item>
+    </string-array>
+
+    <string-array name="hero_dates">
+        <item>2019-03-14</item>
+        <item>2021-07-22</item>
+        <item>2018-11-05</item>
+        <item>2022-05-18</item>
+        <item>2020-09-30</item>
+        <item>2023-01-12</item>
+        <item>2019-08-24</item>
+        <item>2024-02-06</item>
+        <item>2018-04-19</item>
+        <item>2021-11-09</item>
+        <item>2020-03-27</item>
+        <item>2022-10-15</item>
+        <item>2019-06-02</item>
+        <item>2023-07-21</item>
+        <item>2021-01-30</item>
+        <item>2024-06-08</item>
+        <item>2020-12-03</item>
+        <item>2022-08-17</item>
+        <item>2018-09-11</item>
+        <item>2023-04-25</item>
+    </string-array>
+</resources>
